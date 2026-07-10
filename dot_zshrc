@@ -1,0 +1,16 @@
+export NVM_DIR="$HOME/.nvm"
+    [ -s "$HOMEBREW_PREFIX/opt/nvm/nvm.sh" ] && \. "$HOMEBREW_PREFIX/opt/nvm/nvm.sh" # This loads nvm
+    [ -s "$HOMEBREW_PREFIX/opt/nvm/etc/bash_completion.d/nvm" ] && \. "$HOMEBREW_PREFIX/opt/nvm/etc/bash_completion.d/nvm" #
+export PATH="$PATH:/Users/nlj/ch-darwin-arm64"
+export PATH=/usr/local/bin:/usr/local/avr/bin:$PATH
+
+# For Gopls
+export PATH=$PATH:$HOME/go/bin
+
+# For jujitsu dynamic completions
+source <(COMPLETE=zsh jj)
+
+alias ll='ls -laG'
+alias quit='exit'
+
+alias nv='nvim'

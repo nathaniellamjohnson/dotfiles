@@ -1,0 +1,13 @@
+[init]
+	defaultBranch = main
+[user]
+	email = nathanieljohnson009@gmail.com
+	name = nathaniellamjohnson
+[core]
+	editor = hx
+	autocrlf = input
+	excludesfile = /Users/nlj/.gitignore_global
+[color]
+	ui = auto
+[push]
+	default = simple
