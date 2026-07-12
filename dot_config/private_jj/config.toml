@@ -6,3 +6,8 @@ email = "nathanieljohnson009@gmail.com"
 
 [ui]
 editor = "hx"
+
+
+[fix.tools.black]
+command = ["black", "-", "--stdin-filename=$path"]
+patterns = ["glob:**/*.py"]
