@@ -11,3 +11,5 @@
 	ui = auto
 [push]
 	default = simple
+[alias]
+	unstash = stash pop
